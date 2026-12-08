@@ -1,0 +1,326 @@
+[
+  {
+    "id": "01_normal",
+    "cn": "常规选择",
+    "en": "Normal Select",
+    "hotspot_64": [
+      1,
+      1
+    ],
+    "hotspot_48": [
+      1,
+      1
+    ],
+    "hotspot_32": [
+      1,
+      1
+    ],
+    "frame_ms": 170
+  },
+  {
+    "id": "02_link",
+    "cn": "链接选择",
+    "en": "Link Select",
+    "hotspot_64": [
+      1,
+      26
+    ],
+    "hotspot_48": [
+      1,
+      19
+    ],
+    "hotspot_32": [
+      1,
+      13
+    ],
+    "frame_ms": 145
+  },
+  {
+    "id": "03_busy",
+    "cn": "繁忙等待",
+    "en": "Busy",
+    "hotspot_64": [
+      32,
+      32
+    ],
+    "hotspot_48": [
+      24,
+      24
+    ],
+    "hotspot_32": [
+      16,
+      16
+    ],
+    "frame_ms": 130
+  },
+  {
+    "id": "04_working",
+    "cn": "后台运行",
+    "en": "Working in Background",
+    "hotspot_64": [
+      1,
+      1
+    ],
+    "hotspot_48": [
+      1,
+      1
+    ],
+    "hotspot_32": [
+      1,
+      1
+    ],
+    "frame_ms": 145
+  },
+  {
+    "id": "05_help",
+    "cn": "帮助选择",
+    "en": "Help Select",
+    "hotspot_64": [
+      1,
+      1
+    ],
+    "hotspot_48": [
+      1,
+      1
+    ],
+    "hotspot_32": [
+      1,
+      1
+    ],
+    "frame_ms": 165
+  },
+  {
+    "id": "06_unavailable",
+    "cn": "不可用",
+    "en": "Unavailable",
+    "hotspot_64": [
+      1,
+      1
+    ],
+    "hotspot_48": [
+      1,
+      1
+    ],
+    "hotspot_32": [
+      1,
+      1
+    ],
+    "frame_ms": 140
+  },
+  {
+    "id": "07_text",
+    "cn": "文本选择",
+    "en": "Text Select",
+    "hotspot_64": [
+      10,
+      34
+    ],
+    "hotspot_48": [
+      8,
+      25
+    ],
+    "hotspot_32": [
+      5,
+      16
+    ],
+    "frame_ms": 180
+  },
+  {
+    "id": "08_precision",
+    "cn": "精确定位",
+    "en": "Precision Select",
+    "hotspot_64": [
+      14,
+      14
+    ],
+    "hotspot_48": [
+      10,
+      10
+    ],
+    "hotspot_32": [
+      7,
+      7
+    ],
+    "frame_ms": 155
+  },
+  {
+    "id": "09_handwriting",
+    "cn": "手写笔",
+    "en": "Handwriting",
+    "hotspot_64": [
+      1,
+      62
+    ],
+    "hotspot_48": [
+      1,
+      46
+    ],
+    "hotspot_32": [
+      1,
+      30
+    ],
+    "frame_ms": 160
+  },
+  {
+    "id": "10_move",
+    "cn": "移动",
+    "en": "Move",
+    "hotspot_64": [
+      32,
+      32
+    ],
+    "hotspot_48": [
+      24,
+      24
+    ],
+    "hotspot_32": [
+      16,
+      16
+    ],
+    "frame_ms": 140
+  },
+  {
+    "id": "11_resize_ns",
+    "cn": "垂直调整",
+    "en": "Vertical Resize",
+    "hotspot_64": [
+      9,
+      34
+    ],
+    "hotspot_48": [
+      7,
+      26
+    ],
+    "hotspot_32": [
+      4,
+      17
+    ],
+    "frame_ms": 150
+  },
+  {
+    "id": "12_resize_ew",
+    "cn": "水平调整",
+    "en": "Horizontal Resize",
+    "hotspot_64": [
+      30,
+      55
+    ],
+    "hotspot_48": [
+      22,
+      41
+    ],
+    "hotspot_32": [
+      14,
+      27
+    ],
+    "frame_ms": 150
+  },
+  {
+    "id": "13_resize_nwse",
+    "cn": "对角线调整1",
+    "en": "Diagonal Resize 1",
+    "hotspot_64": [
+      27,
+      40
+    ],
+    "hotspot_48": [
+      20,
+      30
+    ],
+    "hotspot_32": [
+      13,
+      20
+    ],
+    "frame_ms": 155
+  },
+  {
+    "id": "14_resize_nesw",
+    "cn": "对角线调整2",
+    "en": "Diagonal Resize 2",
+    "hotspot_64": [
+      34,
+      36
+    ],
+    "hotspot_48": [
+      24,
+      28
+    ],
+    "hotspot_32": [
+      16,
+      18
+    ],
+    "frame_ms": 155
+  },
+  {
+    "id": "15_alternate",
+    "cn": "候选选择",
+    "en": "Alternate Select",
+    "hotspot_64": [
+      62,
+      1
+    ],
+    "hotspot_48": [
+      46,
+      1
+    ],
+    "hotspot_32": [
+      30,
+      1
+    ],
+    "frame_ms": 155
+  },
+  {
+    "id": "16_location",
+    "cn": "位置选择",
+    "en": "Location Select",
+    "hotspot_64": [
+      1,
+      1
+    ],
+    "hotspot_48": [
+      1,
+      1
+    ],
+    "hotspot_32": [
+      1,
+      1
+    ],
+    "frame_ms": 155
+  },
+  {
+    "id": "17_person",
+    "cn": "人员选择",
+    "en": "Person Select",
+    "hotspot_64": [
+      1,
+      1
+    ],
+    "hotspot_48": [
+      1,
+      1
+    ],
+    "hotspot_32": [
+      1,
+      1
+    ],
+    "frame_ms": 155
+  },
+  {
+    "id": "18_grab",
+    "cn": "抓手拖拽",
+    "en": "Grab / Drag",
+    "hotspot_64": [
+      1,
+      1
+    ],
+    "hotspot_48": [
+      1,
+      1
+    ],
+    "hotspot_32": [
+      1,
+      1
+    ],
+    "frame_ms": 140
+  }
+]

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+dist/
+preview/
+sprites/
+scripts/_exe_build/
+scripts/_tw_tmp/
+Thumbs.db
+Desktop.ini

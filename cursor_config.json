@@ -1,0 +1,588 @@
+{
+  "pack_name": "BLG Viper Blue Snake",
+  "pack_name_cn": "BLG Viper 蓝蛇伙伴 Q版像素指针",
+  "slug": "blg_viper_blue_snake",
+  "scheme_prefix": "BLG Viper Blue Snake",
+  "install_folder": "BLGViperBlueSnakeCursors",
+  "macos_identifier": "com.pixelcursor.blg-viper-blue-snake",
+  "linux_theme_name": "BLG-Viper-Blue-Snake",
+  "author": "Custom Cursor Project",
+  "style_tag": "Q版可爱像素 / 蓝粉BLG",
+  "chroma_key": "green",
+  "default_size": 48,
+  "accent_rgb": [
+    0,
+    181,
+    218
+  ],
+  "accent_secondary_rgb": [
+    245,
+    168,
+    204
+  ],
+  "watermark": "",
+  "hotspot_overrides_64": {
+    "01_normal": [
+      1,
+      1
+    ],
+    "02_link": [
+      1,
+      26
+    ],
+    "03_busy": [
+      32,
+      32
+    ],
+    "04_working": [
+      1,
+      1
+    ],
+    "05_help": [
+      1,
+      1
+    ],
+    "06_unavailable": [
+      1,
+      1
+    ],
+    "07_text": [
+      10,
+      34
+    ],
+    "08_precision": [
+      14,
+      14
+    ],
+    "09_handwriting": [
+      1,
+      62
+    ],
+    "10_move": [
+      32,
+      32
+    ],
+    "11_resize_ns": [
+      9,
+      34
+    ],
+    "12_resize_ew": [
+      30,
+      55
+    ],
+    "13_resize_nwse": [
+      27,
+      40
+    ],
+    "14_resize_nesw": [
+      34,
+      36
+    ],
+    "15_alternate": [
+      62,
+      1
+    ],
+    "16_location": [
+      1,
+      1
+    ],
+    "17_person": [
+      1,
+      1
+    ],
+    "18_grab": [
+      1,
+      1
+    ]
+  },
+  "cursors": [
+    {
+      "id": "01_normal",
+      "sheet": "sheet1.png",
+      "row": 0,
+      "cn": "常规选择",
+      "en": "Normal Select",
+      "desc": "轻眨眼，头顶蓝蛇轻轻抬头",
+      "align": "top-left",
+      "hot_mode": "top-left",
+      "frame_ms": 170,
+      "win_reg": "Arrow",
+      "win_inf": "pointer"
+    },
+    {
+      "id": "02_link",
+      "sheet": "sheet1.png",
+      "row": 1,
+      "cn": "链接选择",
+      "en": "Link Select",
+      "desc": "左上指尖轻闪，蓝蛇探头",
+      "align": "top-left",
+      "hot_mode": "finger-tl",
+      "frame_ms": 145,
+      "win_reg": "Hand",
+      "win_inf": "link"
+    },
+    {
+      "id": "03_busy",
+      "sheet": "sheet1.png",
+      "row": 2,
+      "cn": "繁忙等待",
+      "en": "Busy",
+      "desc": "蓝蛇围绕人物顺时针追尾",
+      "align": "center",
+      "hot_mode": "center",
+      "frame_ms": 130,
+      "win_reg": "Wait",
+      "win_inf": "busy"
+    },
+    {
+      "id": "04_working",
+      "sheet": "sheet2.png",
+      "row": 0,
+      "cn": "后台运行",
+      "en": "Working in Background",
+      "desc": "站立时身旁蛇形等待环转动",
+      "align": "top-left",
+      "hot_mode": "top-left",
+      "frame_ms": 145,
+      "win_reg": "AppStarting",
+      "win_inf": "work"
+    },
+    {
+      "id": "05_help",
+      "sheet": "sheet2.png",
+      "row": 1,
+      "cn": "帮助选择",
+      "en": "Help Select",
+      "desc": "人物与蛇一同歪头，问号轻闪",
+      "align": "top-left",
+      "hot_mode": "top-left",
+      "frame_ms": 165,
+      "win_reg": "Help",
+      "win_inf": "help"
+    },
+    {
+      "id": "06_unavailable",
+      "sheet": "sheet2.png",
+      "row": 2,
+      "cn": "不可用",
+      "en": "Unavailable",
+      "desc": "摆手，蓝蛇横身阻拦",
+      "align": "top-left",
+      "hot_mode": "top-left",
+      "frame_ms": 140,
+      "win_reg": "No",
+      "win_inf": "unavailiable"
+    },
+    {
+      "id": "07_text",
+      "sheet": "sheet3.png",
+      "row": 0,
+      "cn": "文本选择",
+      "en": "Text Select",
+      "desc": "扶住I形光标，蓝蛇沿杆探头",
+      "align": "center",
+      "hot_mode": "ibeam",
+      "frame_ms": 180,
+      "win_reg": "IBeam",
+      "win_inf": "text"
+    },
+    {
+      "id": "08_precision",
+      "sheet": "sheet3.png",
+      "row": 1,
+      "cn": "精确定位",
+      "en": "Precision Select",
+      "desc": "推眼镜，蓝蛇注视准星",
+      "align": "center",
+      "hot_mode": "crosshair",
+      "frame_ms": 155,
+      "win_reg": "Crosshair",
+      "win_inf": "cross"
+    },
+    {
+      "id": "09_handwriting",
+      "sheet": "sheet3.png",
+      "row": 2,
+      "cn": "手写笔",
+      "en": "Handwriting",
+      "desc": "握蓝笔，蓝蛇缠住笔杆",
+      "align": "bottom-left",
+      "hot_mode": "pen-bl",
+      "frame_ms": 160,
+      "win_reg": "NWPen",
+      "win_inf": "hand"
+    },
+    {
+      "id": "10_move",
+      "sheet": "sheet4.png",
+      "row": 0,
+      "cn": "移动",
+      "en": "Move",
+      "desc": "坐在盘起的蛇上轻轻起伏",
+      "align": "center",
+      "hot_mode": "center",
+      "frame_ms": 140,
+      "win_reg": "SizeAll",
+      "win_inf": "move"
+    },
+    {
+      "id": "11_resize_ns",
+      "sheet": "sheet4.png",
+      "row": 1,
+      "cn": "垂直调整",
+      "en": "Vertical Resize",
+      "desc": "蓝蛇向上舒展，人物踮脚",
+      "align": "center",
+      "hot_mode": "v-arrow",
+      "frame_ms": 150,
+      "win_reg": "SizeNS",
+      "win_inf": "vert"
+    },
+    {
+      "id": "12_resize_ew",
+      "sheet": "sheet4.png",
+      "row": 2,
+      "cn": "水平调整",
+      "en": "Horizontal Resize",
+      "desc": "蓝蛇水平舒展，人物侧移",
+      "align": "center",
+      "hot_mode": "h-arrow",
+      "frame_ms": 150,
+      "win_reg": "SizeWE",
+      "win_inf": "horz"
+    },
+    {
+      "id": "13_resize_nwse",
+      "sheet": "sheet5.png",
+      "row": 0,
+      "cn": "对角线调整1",
+      "en": "Diagonal Resize 1",
+      "desc": "扶左上右下蛇形杆",
+      "align": "center",
+      "hot_mode": "center",
+      "frame_ms": 155,
+      "win_reg": "SizeNWSE",
+      "win_inf": "dgn1"
+    },
+    {
+      "id": "14_resize_nesw",
+      "sheet": "sheet5.png",
+      "row": 1,
+      "cn": "对角线调整2",
+      "en": "Diagonal Resize 2",
+      "desc": "扶右上左下蛇形杆",
+      "align": "center",
+      "hot_mode": "center",
+      "frame_ms": 155,
+      "win_reg": "SizeNESW",
+      "win_inf": "dgn2"
+    },
+    {
+      "id": "15_alternate",
+      "sheet": "sheet5.png",
+      "row": 2,
+      "cn": "候选选择",
+      "en": "Alternate Select",
+      "desc": "人物和蛇向右上探身",
+      "align": "top-right",
+      "hot_mode": "top-right",
+      "frame_ms": 155,
+      "win_reg": "UpArrow",
+      "win_inf": "alternate"
+    },
+    {
+      "id": "16_location",
+      "sheet": "sheet6.png",
+      "row": 0,
+      "cn": "位置选择",
+      "en": "Location Select",
+      "desc": "举蓝粉定位标，蛇从后探头",
+      "align": "top-left",
+      "hot_mode": "top-left",
+      "frame_ms": 155,
+      "win_reg": "Pin",
+      "win_inf": "pin"
+    },
+    {
+      "id": "17_person",
+      "sheet": "sheet6.png",
+      "row": 1,
+      "cn": "人员选择",
+      "en": "Person Select",
+      "desc": "人物招手，蓝蛇从肩旁打招呼",
+      "align": "top-left",
+      "hot_mode": "top-left",
+      "frame_ms": 155,
+      "win_reg": "Person",
+      "win_inf": "person"
+    },
+    {
+      "id": "18_grab",
+      "sheet": "sheet6.png",
+      "row": 2,
+      "cn": "抓手拖拽",
+      "en": "Grab / Drag",
+      "desc": "抓紧蓝色行李箱，蓝蛇卷住箱柄",
+      "align": "top-left",
+      "hot_mode": "top-left",
+      "frame_ms": 140,
+      "win_reg": null,
+      "win_inf": null
+    }
+  ],
+  "hotspot_overrides_by_size": {
+    "01_normal": {
+      "64": [
+        1,
+        1
+      ],
+      "48": [
+        1,
+        1
+      ],
+      "32": [
+        1,
+        1
+      ]
+    },
+    "02_link": {
+      "64": [
+        1,
+        26
+      ],
+      "48": [
+        1,
+        19
+      ],
+      "32": [
+        1,
+        13
+      ]
+    },
+    "03_busy": {
+      "64": [
+        32,
+        32
+      ],
+      "48": [
+        24,
+        24
+      ],
+      "32": [
+        16,
+        16
+      ]
+    },
+    "04_working": {
+      "64": [
+        1,
+        1
+      ],
+      "48": [
+        1,
+        1
+      ],
+      "32": [
+        1,
+        1
+      ]
+    },
+    "05_help": {
+      "64": [
+        1,
+        1
+      ],
+      "48": [
+        1,
+        1
+      ],
+      "32": [
+        1,
+        1
+      ]
+    },
+    "06_unavailable": {
+      "64": [
+        1,
+        1
+      ],
+      "48": [
+        1,
+        1
+      ],
+      "32": [
+        1,
+        1
+      ]
+    },
+    "07_text": {
+      "64": [
+        10,
+        34
+      ],
+      "48": [
+        8,
+        25
+      ],
+      "32": [
+        5,
+        16
+      ]
+    },
+    "08_precision": {
+      "64": [
+        14,
+        14
+      ],
+      "48": [
+        10,
+        10
+      ],
+      "32": [
+        7,
+        7
+      ]
+    },
+    "09_handwriting": {
+      "64": [
+        1,
+        62
+      ],
+      "48": [
+        1,
+        46
+      ],
+      "32": [
+        1,
+        30
+      ]
+    },
+    "10_move": {
+      "64": [
+        32,
+        32
+      ],
+      "48": [
+        24,
+        24
+      ],
+      "32": [
+        16,
+        16
+      ]
+    },
+    "11_resize_ns": {
+      "64": [
+        9,
+        34
+      ],
+      "48": [
+        7,
+        26
+      ],
+      "32": [
+        4,
+        17
+      ]
+    },
+    "12_resize_ew": {
+      "64": [
+        30,
+        55
+      ],
+      "48": [
+        22,
+        41
+      ],
+      "32": [
+        14,
+        27
+      ]
+    },
+    "13_resize_nwse": {
+      "64": [
+        27,
+        40
+      ],
+      "48": [
+        20,
+        30
+      ],
+      "32": [
+        13,
+        20
+      ]
+    },
+    "14_resize_nesw": {
+      "64": [
+        34,
+        36
+      ],
+      "48": [
+        24,
+        28
+      ],
+      "32": [
+        16,
+        18
+      ]
+    },
+    "15_alternate": {
+      "64": [
+        62,
+        1
+      ],
+      "48": [
+        46,
+        1
+      ],
+      "32": [
+        30,
+        1
+      ]
+    },
+    "16_location": {
+      "64": [
+        1,
+        1
+      ],
+      "48": [
+        1,
+        1
+      ],
+      "32": [
+        1,
+        1
+      ]
+    },
+    "17_person": {
+      "64": [
+        1,
+        1
+      ],
+      "48": [
+        1,
+        1
+      ],
+      "32": [
+        1,
+        1
+      ]
+    },
+    "18_grab": {
+      "64": [
+        1,
+        1
+      ],
+      "48": [
+        1,
+        1
+      ],
+      "32": [
+        1,
+        1
+      ]
+    }
+  }
+}
